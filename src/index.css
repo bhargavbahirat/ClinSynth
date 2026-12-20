@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --google-blue: #1a73e8;
+  --google-blue-hover: #1557b0;
+  --google-blue-soft: #e8f0fe;
+  --google-red: #ea4335;
+  --google-red-text: #c5221f;
+  --google-red-soft: #fce8e6;
+  --google-yellow: #fbbc04;
+  --google-yellow-text: #b06000;
+  --google-yellow-soft: #fef7e0;
+  --google-green: #34a853;
+  --google-green-text: #137333;
+  --google-green-soft: #e6f4ea;
+  --google-canvas: #f8f9fa;
+  --google-ink: #202124;
+  --google-muted: #5f6368;
+  --google-border: #dadce0;
+}
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--google-canvas);
+    color: var(--google-ink);
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

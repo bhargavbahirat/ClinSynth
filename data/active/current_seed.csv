@@ -1,0 +1,31 @@
+record_id,trial_arm,age_band,sex,primary_comorbidity,adverse_event_term
+FICT-SEED-0001,Arm C - Standard Care Comparator,35-49,Male,Controlled gastroesophageal reflux disease,fatigue
+FICT-SEED-0002,Arm C - Standard Care Comparator,35-49,Male,Hyperlipidemia on stable statin therapy,dizziness
+FICT-SEED-0003,Arm A - Oral Kinase Modulator 40mg,65-79,Male,Mild chronic kidney disease (Stage 2),fatigue
+FICT-SEED-0004,Arm C - Standard Care Comparator,50-64,Male,Stage 2 essential hypertension,dizziness
+FICT-SEED-0005,Arm D - Placebo Control,18-34,Male,Stage 2 essential hypertension,peripheral edema
+FICT-SEED-0006,Arm A - Oral Kinase Modulator 40mg,18-34,Male,Seasonal allergic rhinitis,headache
+FICT-SEED-0007,Arm A - Oral Kinase Modulator 40mg,65-79,Female,Hyperlipidemia on stable statin therapy,peripheral edema
+FICT-SEED-0008,Arm B - Oral Kinase Modulator 80mg,18-34,Female,Seasonal allergic rhinitis,diarrhea
+FICT-SEED-0009,Arm A - Oral Kinase Modulator 40mg,50-64,Female,Mild chronic kidney disease (Stage 2),transient transaminase elevation
+FICT-SEED-0010,Arm D - Placebo Control,50-64,Female,Mild chronic kidney disease (Stage 2),peripheral edema
+FICT-SEED-0011,Arm A - Oral Kinase Modulator 40mg,50-64,Male,Controlled gastroesophageal reflux disease,dry mouth
+FICT-SEED-0012,Arm A - Oral Kinase Modulator 40mg,65-79,Female,None documented at baseline,nausea
+FICT-SEED-0013,Arm A - Oral Kinase Modulator 40mg,18-34,Female,Osteoarthritis of knee,diarrhea
+FICT-SEED-0014,Arm D - Placebo Control,18-34,Male,None documented at baseline,peripheral edema
+FICT-SEED-0015,Arm C - Standard Care Comparator,18-34,Male,Hyperlipidemia on stable statin therapy,nausea
+FICT-SEED-0016,Arm D - Placebo Control,50-64,Male,Osteoarthritis of knee,arthralgia
+FICT-SEED-0017,Arm B - Oral Kinase Modulator 80mg,50-64,Female,Controlled gastroesophageal reflux disease,peripheral edema
+FICT-SEED-0018,Arm B - Oral Kinase Modulator 80mg,65-79,Male,None documented at baseline,decreased appetite
+FICT-SEED-0019,Arm B - Oral Kinase Modulator 80mg,50-64,Female,Stage 2 essential hypertension,transient transaminase elevation
+FICT-SEED-0020,Arm B - Oral Kinase Modulator 80mg,65-79,Male,Stage 2 essential hypertension,dizziness
+FICT-SEED-0021,Arm D - Placebo Control,18-34,Male,Type 2 diabetes mellitus (diet-controlled),transient transaminase elevation
+FICT-SEED-0022,Arm C - Standard Care Comparator,18-34,Female,Type 2 diabetes mellitus (diet-controlled),diarrhea
+FICT-SEED-0023,Arm B - Oral Kinase Modulator 80mg,18-34,Male,None documented at baseline,peripheral edema
+FICT-SEED-0024,Arm D - Placebo Control,35-49,Female,Hyperlipidemia on stable statin therapy,maculopapular rash
+FICT-SEED-0025,Arm A - Oral Kinase Modulator 40mg,50-64,Male,None documented at baseline,decreased appetite
+FICT-SEED-0026,Arm A - Oral Kinase Modulator 40mg,50-64,Female,Type 2 diabetes mellitus (diet-controlled),headache
+FICT-SEED-0027,Arm C - Standard Care Comparator,50-64,Female,Mild chronic kidney disease (Stage 2),maculopapular rash
+FICT-SEED-0028,Arm A - Oral Kinase Modulator 40mg,18-34,Male,Seasonal allergic rhinitis,dry mouth
+FICT-SEED-0029,Arm A - Oral Kinase Modulator 40mg,18-34,Male,Mild chronic kidney disease (Stage 2),maculopapular rash
+FICT-SEED-0030,Arm B - Oral Kinase Modulator 80mg,35-49,Male,Osteoarthritis of knee,maculopapular rash

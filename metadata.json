@@ -1,0 +1,6 @@
+{
+  "name": "Clinical AE Synthetic Augmentation Console",
+  "description": "Multi-agent clinical adverse-event synthetic data augmentation platform with live supervisor orchestration, schema validation, diversity evaluation, LLM quality judging, targeted refinement, and human review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
